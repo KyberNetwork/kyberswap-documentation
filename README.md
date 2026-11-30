@@ -30,7 +30,7 @@ layout:
 
 # Introduction to KyberSwap
 
-**KyberSwap** is a multi-chain decentralized solution developed within the Kyber Network Ecosystem, offering advanced trading tools and a comprehensive suite of earning opportunities across EVM blockchain networks. Built on [decentralized finance](https://docs.kyberswap.com/getting-started/foundational-topics/decentralized-finance) (DeFi) principles of open access, KyberSwap serves human users through the interface, builders and developers through open APIs, and AI agents through pre-built skills and an MCP server.
+**KyberSwap** is a multi-chain decentralized solution developed within the Kyber Network Ecosystem, offering advanced trading tools across EVM and non-EVM networks, alongside a comprehensive suite of earning opportunities. Built on [decentralized finance](https://docs.kyberswap.com/getting-started/foundational-topics/decentralized-finance) (DeFi) principles of open access, KyberSwap serves users through the interface, builders and developers through open APIs, and AI agents through pre-built skills and an MCP server.
 
 Through the KyberSwap Interface, users can access a full suite of on-chain trading tools — swap on one chain or across chains, limit order, stop market — alongside Kyber Earn, a hub to explore and manage earning opportunities. Through the KyberSwap Public APIs, developers and builders can integrate decentralized trading and liquidity tools into their own dApps. KyberSwap also provides pre-built skills and an MCP server for developers and AI agents to interact with KyberSwap's on-chain infrastructure for data queries, automated trading, and liquidity provision.
 
