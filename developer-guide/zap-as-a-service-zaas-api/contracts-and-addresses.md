@@ -64,6 +64,10 @@ Arc (ChainID: 5042)
 * KSZapRouterV3: [`0x3bdB21Ea8793AcBF0cE18954865b7572694d037f`](https://arc.etherscan.io/address/0x3bdB21Ea8793AcBF0cE18954865b7572694d037f)
 * KSZapValidatorV3Part1: [`0x00F7EE284f94085f664c6cA5a88cc4B3399B685c`](https://arc.etherscan.io/address/0x00F7EE284f94085f664c6cA5a88cc4B3399B685c)
 
+{% hint style="warning" %}
+Do not grant approval to these contract addresses.
+{% endhint %}
+
 <details>
 
 <summary>V2 contracts</summary>
