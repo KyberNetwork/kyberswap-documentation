@@ -67,6 +67,10 @@ const signature = await signer.signTypedData(
 );
 ```
 
+{% hint style="info" %}
+**Smart contract wallets:** set `maker` to the wallet's address and sign the cancel message with the wallet. The API checks the cancel signature the same way as an order signature, including EIP-1271. See [Smart Contract Wallets (EIP-1271)](https://docs.kyberswap.com/developer-guide/limit-order-api/how-to-guides/place-a-limit-order#smart-contract-wallets-eip-1271).
+{% endhint %}
+
 ### Step 4 — Submit the Gasless Cancel
 
 ```typescript

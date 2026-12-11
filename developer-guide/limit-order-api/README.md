@@ -29,6 +29,7 @@ KyberSwap Limit Order lets users trade at a predefined rate that is automaticall
 ### What the API Can Do
 
 * Place limit orders gaslessly (Maker signs off-chain, no gas)
+* Accept orders and gasless cancels signed by smart contract wallets ([EIP-1271](https://docs.kyberswap.com/developer-guide/limit-order-api/how-to-guides/place-a-limit-order#smart-contract-wallets-eip-1271)) as well as EOAs
 * Fill single or batched limit orders on-chain (Taker)
 * Cancel orders gaslessly (up to 5-minute wait) or immediately on-chain (Hard Cancel with gas)
 * Query open orders sorted by best rate

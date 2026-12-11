@@ -81,6 +81,10 @@ const signature = await signer.signTypedData(
 );
 ```
 
+{% hint style="info" %}
+Signing with a smart contract wallet (multisig or account-abstraction wallet)? See [Smart Contract Wallets (EIP-1271)](https://docs.kyberswap.com/developer-guide/limit-order-api/how-to-guides/place-a-limit-order#smart-contract-wallets-eip-1271).
+{% endhint %}
+
 ### Step 4 — Submit the Order
 
 Append `salt` and `signature` to the original request body and POST to `/write/api/v1/orders`:
@@ -101,6 +105,50 @@ console.log("Order created:", order.data.orderId);
 ```
 
 The response includes an `orderId` which can be used to track, query, or cancel the order.
+
+### Smart Contract Wallets (EIP-1271)
+
+Makers can be smart contract wallets, such as multisigs or account-abstraction wallets, as well as EOAs. The API checks a signature in two steps:
+
+1. It recovers the signer from the signature (ECDSA). If the signer is `maker`, the signature is valid.
+2. If not, it calls `isValidSignature(bytes32 hash, bytes signature)` on the `maker` contract, as defined in [EIP-1271 (ERC-1271)](https://eips.ethereum.org/EIPS/eip-1271). The signature is valid if the call returns the magic value `0x1626ba7e`.
+
+`hash` is the standard EIP-712 digest of the message returned by `/sign-message`:
+
+```
+keccak256("\x19\x01" ‖ domainSeparator ‖ hashStruct(message))
+```
+
+The flow is the same as above, with these differences:
+
+* **`maker`**: use the smart wallet's address, not the address of an owner or signing key. The wallet must already be deployed on the order's chain.
+* **Funds and allowance**: the `makerAsset` balance and the approval to the Limit Order contract (Step 2) must be on the smart wallet. The API checks the wallet's balance when the order is created.
+* **`signature`**: submit the bytes that the wallet's `isValidSignature` accepts for the digest above, hex-encoded and at least 65 bytes long. How you produce them depends on the wallet. Usually the wallet's SDK signs the EIP-712 typed data; for a multisig, it combines the owners' signatures in the wallet's own format.
+
+{% hint style="warning" %}
+The Limit Order contract checks the maker signature again on-chain when the order is first filled. It calls `isValidSignature` on the wallet with the exact `signature` bytes you submitted. If the wallet stops accepting that signature before the first fill (for example, its owners or signing threshold change), fills revert. Cancel such orders and create new ones.
+{% endhint %}
+
+To check a signature before you submit it, call the wallet directly:
+
+```typescript
+const digest = ethers.TypedDataEncoder.hash(
+    data.domain,
+    { Order: data.types.Order },
+    data.message
+);
+
+const wallet = new ethers.Contract(
+    smartWalletAddress,
+    ["function isValidSignature(bytes32 hash, bytes signature) view returns (bytes4)"],
+    provider
+);
+
+const magicValue = await wallet.isValidSignature(digest, signature);
+// magicValue must be "0x1626ba7e"
+```
+
+The same rules apply to the signature for a [gasless cancel](https://docs.kyberswap.com/developer-guide/limit-order-api/how-to-guides/cancel-an-order-gasless).
 
 ### Related
 

@@ -25,15 +25,15 @@ Returned in the response body as `{ "code": ..., "message": "..." }`.
 
 #### Order Creation
 
-| Code   | Message                | Description                                                                             |
-| ------ | ---------------------- | --------------------------------------------------------------------------------------- |
-| `4001` | Invalid chain ID       | The `chainId` is not supported.                                                         |
-| `4002` | Invalid maker asset    | The `makerAsset` address is not a valid ERC-20 on the specified chain.                  |
-| `4003` | Invalid taker asset    | The `takerAsset` address is not a valid ERC-20 on the specified chain.                  |
-| `4004` | Invalid signature      | The EIP-712 signature does not match the Maker's address.                               |
-| `4005` | Order expired          | The `expiredAt` timestamp is in the past.                                               |
-| `4006` | Making amount too low  | The `makingAmount` is below the minimum accepted value.                                 |
-| `4007` | Insufficient allowance | The Limit Order contract does not have sufficient allowance to cover all active orders. |
+| Code   | Message                | Description                                                                                                                      |
+| ------ | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| `4001` | Invalid chain ID       | The `chainId` is not supported.                                                                                                  |
+| `4002` | Invalid maker asset    | The `makerAsset` address is not a valid ERC-20 on the specified chain.                                                           |
+| `4003` | Invalid taker asset    | The `takerAsset` address is not a valid ERC-20 on the specified chain.                                                           |
+| `4004` | Invalid signature      | The EIP-712 signature was not signed by `maker`, and the `maker` contract did not accept it through EIP-1271 `isValidSignature`. |
+| `4005` | Order expired          | The `expiredAt` timestamp is in the past.                                                                                        |
+| `4006` | Making amount too low  | The `makingAmount` is below the minimum accepted value.                                                                          |
+| `4007` | Insufficient allowance | The Limit Order contract does not have sufficient allowance to cover all active orders.                                          |
 
 #### Order Query
 
@@ -44,11 +44,11 @@ Returned in the response body as `{ "code": ..., "message": "..." }`.
 
 #### Cancellation
 
-| Code   | Message                  | Description                                                      |
-| ------ | ------------------------ | ---------------------------------------------------------------- |
-| `4200` | Order already cancelled  | The order was already cancelled and cannot be cancelled again.   |
-| `4201` | Order already filled     | A filled order cannot be cancelled.                              |
-| `4202` | Invalid cancel signature | The EIP-712 cancel signature does not match the Maker's address. |
+| Code   | Message                  | Description                                                                                                                             |
+| ------ | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `4200` | Order already cancelled  | The order was already cancelled and cannot be cancelled again.                                                                          |
+| `4201` | Order already filled     | A filled order cannot be cancelled.                                                                                                     |
+| `4202` | Invalid cancel signature | The EIP-712 cancel signature was not signed by `maker`, and the `maker` contract did not accept it through EIP-1271 `isValidSignature`. |
 
 #### Fill
 
