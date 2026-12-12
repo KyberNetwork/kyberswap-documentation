@@ -42,7 +42,7 @@ A route plan's `flow_type` is one of `bridge_only`, `swap_then_bridge`, `bridge_
 
 |                                     | Values in API spec v1.1.2                                                                                            |
 | ----------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| Networks (`ChainName`)              | `ethereum`, `arbitrum`, `base`, `bsc`, `robinhood`, `hyperevm`, `elysium`                                            |
+| Networks (`ChainName`)              | `ethereum`, `arbitrum`, `base`, `bsc`, `robinhood`, `hyperevm`, `elysium`, `polygon`, `monad`, `avalanche`           |
 | Bridge providers (`BridgeProvider`) | `across`, `mayan`, `near_intents`, `relay`, `cctp_v2_fast`, `cctp_v2`, `ccip`, `eco`, `symbiosis`, `arbitrum_bridge` |
 
 The live lists are returned by `GET /api/v1/supported-networks` and `GET /api/v1/bridge-providers`. Use these endpoints at runtime instead of hardcoding the values.
