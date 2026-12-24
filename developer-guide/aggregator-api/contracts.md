@@ -152,3 +152,10 @@ Elysium (ChainID: 99901)
 * **MetaAggregationRouterV2:** [`0x6131B5fae19EA4f9D964eAc0408E4408b66337b5`](https://elysium.kinetiq.xyz/explorer/address/0x6131B5fae19EA4f9D964eAc0408E4408b66337b5)
 * **AggregationExecutorProxy:** [`0x8F10B468b06c6FD214B65F87778827F7D113f996`](https://elysium.kinetiq.xyz/explorer/address/0x8F10B468b06c6FD214B65F87778827F7D113f996)
 * **InputScalingHelperV2:** [`0x2f577A41BeC1BE1152AeEA12e73b7391d15f655D`](https://elysium.kinetiq.xyz/explorer/address/0x2f577A41BeC1BE1152AeEA12e73b7391d15f655D)
+
+Ink (ChainID: 57073)
+
+* **KSAggregationRouterV3:** [`0x6868d319c8c9a78f7d39dc3602c5c917315132d7`](https://explorer.inkonchain.com/address/0x6868d319c8c9a78f7d39dc3602c5c917315132d7)
+* **MetaAggregationRouterV2:** [`0x6131B5fae19EA4f9D964eAc0408E4408b66337b5`](https://explorer.inkonchain.com/address/0x6131B5fae19EA4f9D964eAc0408E4408b66337b5)
+* **AggregationExecutorProxy:** [`0x8F10B468b06c6FD214B65F87778827F7D113f996`](https://explorer.inkonchain.com/address/0x8F10B468b06c6FD214B65F87778827F7D113f996)
+* **InputScalingHelperV2:** [`0x2f577A41BeC1BE1152AeEA12e73b7391d15f655D`](https://explorer.inkonchain.com/address/0x2f577A41BeC1BE1152AeEA12e73b7391d15f655D)

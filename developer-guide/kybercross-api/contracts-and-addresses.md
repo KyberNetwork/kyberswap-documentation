@@ -48,3 +48,8 @@ Elysium (ChainID: 1337)
 
 * **KSBridgeRouter:** [`0x6470998fC57f74682EbDE0739119608C37A6cDc0`](https://elysium.kinetiq.xyz/address/0x6470998fC57f74682EbDE0739119608C37A6cDc0)
 * **KSIntentInboxFactory:** [`0x9581CEe724009957F3Ab2420Bc0036357d96A99B`](https://elysium.kinetiq.xyz/address/0x9581CEe724009957F3Ab2420Bc0036357d96A99B)
+
+Ink (ChainID: 57073)
+
+* **KSBridgeRouter:** [`0x6470998fC57f74682EbDE0739119608C37A6cDc0`](https://explorer.inkonchain.com/address/0x6470998fC57f74682EbDE0739119608C37A6cDc0)
+* **KSIntentInboxFactory:** [`0x9581CEe724009957F3Ab2420Bc0036357d96A99B`](https://explorer.inkonchain.com/address/0x9581CEe724009957F3Ab2420Bc0036357d96A99B)

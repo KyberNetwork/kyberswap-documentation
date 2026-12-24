@@ -105,3 +105,13 @@ Robinhood (ChainID: 4663)
 Arc (ChainID: 5042)
 
 * **DSLOProtocol**: [`0xcab2FA2eeab7065B45CBcF6E3936dDE2506b4f6C`](https://arc.etherscan.io/address/0xcab2FA2eeab7065B45CBcF6E3936dDE2506b4f6C)
+
+Elysium (ChainID: 1337)
+
+* **DSLOProtocol:** [`0x2C1cd24649c30a3048BD0D58802E601f858e835a`](https://elysium.kinetiq.xyz/address/0x2C1cd24649c30a3048BD0D58802E601f858e835a)
+* **WETHUnwrapper:** [`0x37334Cd06DFEcd2e9b3937a6dA17853d637A5b94`](https://elysium.kinetiq.xyz/address/0x37334Cd06DFEcd2e9b3937a6dA17853d637A5b94)
+
+Ink (ChainID: 57073)
+
+* **DSLOProtocol:** [`0xcab2FA2eeab7065B45CBcF6E3936dDE2506b4f6C`](https://explorer.inkonchain.com/address/0xcab2FA2eeab7065B45CBcF6E3936dDE2506b4f6C)
+* **WETHUnwrapper:** [`0x37334Cd06DFEcd2e9b3937a6dA17853d637A5b94`](https://explorer.inkonchain.com/address/0x37334Cd06DFEcd2e9b3937a6dA17853d637A5b94)
