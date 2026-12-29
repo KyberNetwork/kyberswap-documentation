@@ -81,10 +81,6 @@ Include:
 
 For High and Critical findings, include a runnable Foundry proof of concept (PoC).
 
-### What happens after you submit
-
-The team confirms receipt within 7 business days, then reviews the report, assigns a severity level and works on a fix. Rewards are paid in USDC within 7 working days after the fix is confirmed.
-
 ## Program rules
 
 ### Testing
