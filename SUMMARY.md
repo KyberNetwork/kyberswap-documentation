@@ -159,6 +159,7 @@
 ## Security
 
 * [Audits](security/audits.md)
+* [Bug Bounty Program](security/bug-bounty-program.md)
 
 ## Reference
 
