@@ -10,7 +10,7 @@ description: Auto-compounding single-asset strategies on Kyber Earn
 
 Partner Vaults are single-asset, auto-compounding strategy vaults operated by third-party protocols and made accessible through Kyber Earn. You deposit one asset, and the partner protocol allocates it across a set of DeFi positions and rebalances according to that vault's strategy.
 
-At launch, Partner Vaults are provided by [ether.fi](https://etherfi.gitbook.io/etherfi) through its Liquid vaults (more partner vaults will come soon).
+At launch, Partner Vaults are provided by [ether.fi](https://etherfi.gitbook.io/etherfi), Sky through its Liquid vaults (more partner vaults will come soon).
 
 {% hint style="info" %}
 Kyber Earn does not operate Partner Vaults or manage their strategies. Deposited assets are held in the partner protocol's vault contracts. Returns are variable and not guaranteed.
@@ -38,7 +38,7 @@ Partner Vaults are operated and managed by [ether.fi](https://ether.fi/) or othe
 
 **Ready to start?** Browse the available vaults, compare their APY and TVL, and open any vault to see what its strategy does before you commit: [https://kyberswap.com/earn/vaults](https://kyberswap.com/earn/vaults), or choose Earn > Explore Vaults from the menu.
 
-**Want to understand the mechanism?** Each vault is operated by its partner protocol, which decides how deposits are allocated and rebalanced. For [ether.fi](https://ether.fi/) vaults, see their documentation: [https://etherfi.gitbook.io/etherfi](https://etherfi.gitbook.io/etherfi).
+**Want to understand the mechanism?** Each vault is operated by its partner protocol, which decides how deposits are allocated and rebalanced. For more details on how each vault works, please refer to the documentation provided by the respective partner protocol.
 
 #### Withdrawal options
 
